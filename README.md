@@ -7,53 +7,7 @@
 <br>
 
 <img src="assets/banner.gif" width="760"/>
-
 </div>
-
----
-
-## Current Path
-
-```text
-Deep Learning
-      │
-      ▼
-Transformers
-      │
-      ▼
-PyTorch Internals
-      │
-      ▼
-CUDA
-      │
-      ▼
-Triton
-      │
-      ▼
-Compiler Optimizations
-      │
-      ▼
-ML Infrastructure
-```
-
----
-
-## Focus
-
-```yaml
-Learning:
-  - Convolutional Neural Networks
-
-Building:
-  - Deep Learning implementations
-
-Reading:
-  - Dive into Deep Learning
-
-Next:
-  - Transformers
-```
-
 ---
 
 ## Exploring
@@ -65,19 +19,6 @@ Torch Dispatcher
 Tensor Layouts
 Kernel Fusion
 Triton
-```
-
----
-
-## Building
-
-```text
-Tensor Operations
-Autograd
-Neural Network Modules
-Optimizers
-CNNs
-Transformers
 ```
 
 ---
