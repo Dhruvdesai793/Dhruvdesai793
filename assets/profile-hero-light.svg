@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-label="Dhruv Desai. Systems and deep learning. Exploring high performance machine learning systems.">
+<style>
+*{box-sizing:border-box}
+.bg{fill:#ffffff} .ink{fill:#1f2328} .muted{fill:#656d76} .rule{stroke:#d8dee4}
+.kicker{font:600 11px 'Arial',sans-serif;letter-spacing:2.2px}
+.name{font:500 68px Georgia,'Times New Roman',serif;letter-spacing:-2px}
+.sub{font:400 15px 'Arial',sans-serif;letter-spacing:.1px}
+.micro{font:500 10px 'Arial',sans-serif;letter-spacing:1.6px}
+.globe{fill:#f4f6f8;stroke:#d8dee4;stroke-width:1}
+.mesh{fill:none;stroke:#b8c3cc;stroke-width:1;opacity:.75}
+.dot{fill:#e8492a;transform-box:fill-box;transform-origin:center;animation:pulse 3.2s ease-in-out infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 30s linear infinite}
+.orbit2{transform-box:fill-box;transform-origin:center;animation:spin 42s linear infinite reverse}
+.float{animation:float 7s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}} @keyframes pulse{50%{opacity:.35;transform:scale(.72)}} @keyframes float{50%{transform:translateY(-7px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect class="bg" width="1000" height="430"/>
+<text x="34" y="36" class="kicker" fill="#e8492a">DHRUV DESAI</text>
+<text x="966" y="36" text-anchor="end" class="micro muted">SYSTEMS / DEEP LEARNING</text>
+<line x1="34" y1="53" x2="966" y2="53" class="rule"/>
+<g class="float">
+  <text x="40" y="158" class="name ink">Dhruv</text>
+  <text x="40" y="232" class="name ink">Desai</text>
+  <text x="43" y="280" class="sub muted">Exploring the systems underneath modern deep learning.</text>
+  <text x="43" y="313" class="sub muted">Kernels, compiler paths, tensor layouts.</text>
+  <line x1="43" y1="345" x2="255" y2="345" stroke="#e8492a" stroke-width="2"/>
+  <text x="43" y="374" class="micro muted">FLASHATTENTION · TORCH.COMPILE · TRITON</text>
+</g>
+<g transform="translate(735 230)">
+ <circle r="155" class="globe"/>
+ <g class="orbit">
+  <ellipse rx="143" ry="53" class="mesh"/>
+  <ellipse rx="143" ry="96" class="mesh"/>
+  <ellipse rx="52" ry="143" class="mesh"/>
+  <ellipse rx="96" ry="143" class="mesh"/>
+  <path d="M-142 0H142M0-142V142" class="mesh"/>
+ </g>
+ <g class="orbit2">
+  <ellipse rx="126" ry="143" class="mesh" transform="rotate(54)"/>
+  <ellipse rx="126" ry="143" class="mesh" transform="rotate(-54)"/>
+ </g>
+ <g class="float">
+  <circle cx="-87" cy="-82" r="3" class="dot"/>
+  <circle cx="75" cy="-101" r="2.5" class="dot" style="animation-delay:.7s"/>
+  <circle cx="112" cy="34" r="3" class="dot" style="animation-delay:1.2s"/>
+  <circle cx="-44" cy="119" r="2.5" class="dot" style="animation-delay:1.8s"/>
+  <circle cx="18" cy="-27" r="2" class="dot" style="animation-delay:2.3s"/>
+ </g>
+</g>
+<line x1="34" y1="407" x2="966" y2="407" class="rule"/>
+<text x="34" y="424" class="micro muted">LEARNING BY BUILDING</text>
+<text x="966" y="424" text-anchor="end" class="micro muted">INDIA</text>
+</svg>
