@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="58" viewBox="0 0 1000 58" role="img" aria-label="02 TOOLKIT">
+<style>
+.bg{fill:#ffffff}.title{fill:#1f2328;font:600 15px Arial,sans-serif;letter-spacing:2px}
+.num{fill:#e8492a;font:600 12px Arial,sans-serif;letter-spacing:1px}
+.note{fill:#656d76;font:500 10px Arial,sans-serif;letter-spacing:1.6px}
+.rule{stroke:#d8dee4;transform-origin:left;animation:draw .9s cubic-bezier(.16,1,.3,1) both}
+.text{opacity:0;animation:rise .65s cubic-bezier(.16,1,.3,1) .1s forwards}
+@keyframes draw{from{transform:scaleX(0)}}@keyframes rise{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<rect class="bg" width="1000" height="58"/>
+<g class="text"><text x="2" y="24" class="num">02</text><text x="43" y="24" class="title">TOOLKIT</text><text x="998" y="23" text-anchor="end" class="note">SELECTED TOOLS</text></g>
+<line x1="0" y1="43" x2="1000" y2="43" class="rule" stroke="#d8dee4" stroke-width="1"/>
+</svg>
