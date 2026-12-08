@@ -1,57 +1,17 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg">
-  <img src="assets/profile-hero-light.svg" width="100%" alt="Dhruv Desai. Systems and deep learning. Exploring kernels, compiler paths, and tensor layouts.">
-</picture>
+<img src="assets/hero.svg" width="100%" alt="Hi, I'm Dhruv. Exploring the systems underneath modern deep learning.">
 
-<br><br>
+<a href="https://github.com/Dhruvdesai793?tab=repositories"><img src="assets/btn-github.svg" height="44" alt="GitHub @Dhruvdesai793"></a>
+<a href="https://medium.com/@blixture793"><img src="assets/btn-medium.svg" height="44" alt="Medium @blixture793"></a>
+<a href="https://www.linkedin.com/in/dhruv-desai-b0779b370/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn Dhruv Desai"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-01-dark.svg">
-  <img src="assets/section-01-light.svg" width="100%" alt="01 Current focus · GPU systems">
-</picture>
+<img src="assets/stats.svg" width="100%" alt="My GitHub numbers">
 
-`FlashAttention` &nbsp;·&nbsp; `torch.compile()` &nbsp;·&nbsp; `Torch Dispatcher` &nbsp;·&nbsp; `Tensor Layouts` &nbsp;·&nbsp; `Kernel Fusion` &nbsp;·&nbsp; `Triton`
+<img src="assets/heatmap.svg" width="100%" alt="Contributions per day">
 
-<br><br>
+<img src="assets/months.svg" width="100%" alt="Contributions per month">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-02-dark.svg">
-  <img src="assets/section-02-light.svg" width="100%" alt="02 Toolkit · Selected tools">
-</picture>
+<img src="assets/terminal.svg" width="100%" alt="Who I am, current focus, learned so far and next: RNN, Transformers, RL">
 
-**Languages** &nbsp; <sub>Python · C++ · C · TypeScript</sub><br>
-**Deep learning** &nbsp; <sub>PyTorch · NumPy · OpenCV</sub><br>
-**Backend** &nbsp; <sub>FastAPI · Node.js · Express</sub><br>
-**Frontend** &nbsp; <sub>React · Next.js · Tailwind CSS</sub><br>
-**Systems** &nbsp; <sub>Linux · Docker · Git</sub>
+<img src="assets/toolkit.svg" width="100%" alt="Toolkit: Python, C++, PyTorch, FastAPI, React, Linux, Docker and more">
 
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-03-dark.svg">
-  <img src="assets/section-03-light.svg" width="100%" alt="03 Learning log · 2026.07">
-</picture>
-
-**Completed** &nbsp; <sub>Tensor fundamentals · Storage & strides · Memory layout · Broadcasting · Autograd · CNNs: LeNet, ResNeXt, DenseNet</sub><br>
-**Next** &nbsp; <sub>RNN → Transformers → RL</sub>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-04-dark.svg">
-  <img src="assets/section-04-light.svg" width="100%" alt="04 GitHub activity">
-</picture>
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Dhruvdesai793&hide_border=true&hide_title=true&show_icons=true&theme=transparent" alt="Dhruv's GitHub stats">
-&nbsp;&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhruvdesai793&layout=compact&hide_border=true&theme=transparent" alt="Top languages">
-
-</div>
-
-<br>
-
-<div align="center">
-<sub>LEARNING BY BUILDING &nbsp;·&nbsp; SYSTEMS / DEEP LEARNING</sub>
-</div>
+<div align="center"><sub>LEARNING BY BUILDING · numbers redrawn nightly by a GitHub Action</sub></div>
