@@ -5,33 +5,42 @@
 
 <br><br>
 
-### 01 / CURRENT FOCUS
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-01-dark.svg">
+  <img src="assets/section-01-light.svg" width="100%" alt="01 Current focus · GPU systems">
+</picture>
 
 `FlashAttention` &nbsp;·&nbsp; `torch.compile()` &nbsp;·&nbsp; `Torch Dispatcher` &nbsp;·&nbsp; `Tensor Layouts` &nbsp;·&nbsp; `Kernel Fusion` &nbsp;·&nbsp; `Triton`
 
-<br>
+<br><br>
 
-### 02 / TOOLKIT
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-02-dark.svg">
+  <img src="assets/section-02-light.svg" width="100%" alt="02 Toolkit · Selected tools">
+</picture>
 
-**Languages**<br>
-<img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB"> <img src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=00599C"> <img src="https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=A8B9CC"> <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6">
+**Languages** &nbsp; <sub>Python · C++ · C · TypeScript</sub><br>
+**Deep learning** &nbsp; <sub>PyTorch · NumPy · OpenCV</sub><br>
+**Backend** &nbsp; <sub>FastAPI · Node.js · Express</sub><br>
+**Frontend** &nbsp; <sub>React · Next.js · Tailwind CSS</sub><br>
+**Systems** &nbsp; <sub>Linux · Docker · Git</sub>
 
-**Deep learning**<br>
-<img src="https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=EE4C2C"> <img src="https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=4DABCF"> <img src="https://img.shields.io/badge/OpenCV-111111?style=flat-square&logo=opencv&logoColor=5C3EE8">
+<br><br>
 
-**Backend · Frontend · Systems**<br>
-<img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=009688"> <img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=5FA04E"> <img src="https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=FFFFFF"> <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB"> <img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=FFFFFF"> <img src="https://img.shields.io/badge/TailwindCSS-111111?style=flat-square&logo=tailwindcss&logoColor=06B6D4"> <img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=FCC624"> <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=2496ED"> <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-03-dark.svg">
+  <img src="assets/section-03-light.svg" width="100%" alt="03 Learning log · 2026.07">
+</picture>
 
-<br>
+**Completed** &nbsp; <sub>Tensor fundamentals · Storage & strides · Memory layout · Broadcasting · Autograd · CNNs: LeNet, ResNeXt, DenseNet</sub><br>
+**Next** &nbsp; <sub>RNN → Transformers → RL</sub>
 
-### 03 / LEARNING LOG · 2026.07
+<br><br>
 
-**Completed** &nbsp; Tensor fundamentals · Storage & strides · Memory layout · Broadcasting · Autograd · CNNs: LeNet, ResNeXt, DenseNet<br>
-**Next** &nbsp; RNN → Transformers → RL
-
-<br>
-
-### 04 / GITHUB
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-04-dark.svg">
+  <img src="assets/section-04-light.svg" width="100%" alt="04 GitHub activity">
+</picture>
 
 <div align="center">
 
@@ -41,6 +50,8 @@
 
 </div>
 
+<br>
+
 <div align="center">
-<sub>Learning by building · Systems / deep learning</sub>
+<sub>LEARNING BY BUILDING &nbsp;·&nbsp; SYSTEMS / DEEP LEARNING</sub>
 </div>
