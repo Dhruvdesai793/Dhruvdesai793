@@ -25,5 +25,5 @@
 <g class="orbit2"><ellipse rx="126" ry="143" class="mesh" transform="rotate(54)"/><ellipse rx="126" ry="143" class="mesh" transform="rotate(-54)"/></g>
 <g class="float"><circle cx="-87" cy="-82" r="3" class="dot"/><circle cx="75" cy="-101" r="2.5" class="dot" style="animation-delay:.7s"/><circle cx="112" cy="34" r="3" class="dot" style="animation-delay:1.2s"/><circle cx="-44" cy="119" r="2.5" class="dot" style="animation-delay:1.8s"/><circle cx="18" cy="-27" r="2" class="dot" style="animation-delay:2.3s"/></g>
 </g>
-<line x1="34" y1="407" x2="966" y2="407" class="rule"/><text x="34" y="424" class="micro muted">LEARNING BY BUILDING</text><text x="966" y="424" text-anchor="end" class="micro muted">INDIA</text>
+<line x1="34" y1="407" x2="966" y2="407" class="rule"/><text x="34" y="424" class="micro muted">LEARNING BY BUILDING</text><text x="966" y="424" text-anchor="end" class="micro muted">GITHUB PROFILE</text>
 </svg>
