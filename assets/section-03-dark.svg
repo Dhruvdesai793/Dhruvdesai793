@@ -7,8 +7,9 @@
 .text{opacity:0;animation:rise .65s cubic-bezier(.16,1,.3,1) .1s forwards}
 @keyframes draw{from{transform:scaleX(0)}}@keyframes rise{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
-</style>
+.sweep{stroke:#ff7b55;stroke-width:1.5;stroke-dasharray:80 920;stroke-dashoffset:0;animation:scan 10s linear infinite;opacity:.8}@keyframes scan{to{stroke-dashoffset:-1000}}</style>
 <rect class="bg" width="1000" height="58"/>
 <g class="text"><text x="2" y="24" class="num">03</text><text x="43" y="24" class="title">LEARNING LOG</text><text x="998" y="23" text-anchor="end" class="note">2026.07</text></g>
 <line x1="0" y1="43" x2="1000" y2="43" class="rule" stroke="#30363d" stroke-width="1"/>
+<line x1="0" y1="43" x2="1000" y2="43" class="sweep"/>
 </svg>
